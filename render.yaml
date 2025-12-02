@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: voicebot-outbound
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port 10000
+    envVars:
+      - key: EXOTEL_SID
+        value: bdfe55a52110c284aba1770672a230705a810cf0af30c5ca
+      - key: EXOTEL_TOKEN
+        value: a6c0bf0087b268a7b8de6e1ec54b5eb70041ef142fd1a29d
+      - key: EXOTEL_CALLER_ID
+        value: 07948516477
+      - key: BOT_WEBHOOK_URL
+        value: https://krishvatech-voice-agent.onrender.com/exotel/voicebot-webhook

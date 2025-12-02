@@ -1,0 +1,786 @@
+ warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+✅ Script started
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+INFO:     Started server process [6973]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8888 (Press CTRL+C to quit)
+INFO:     100.64.0.32:42904 - "GET / HTTP/1.1" 200 OK
+INFO:     100.64.0.26:55454 - "GET / HTTP/1.1" 200 OK
+INFO:     100.64.0.25:48028 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     ('100.64.0.25', 57994) - "WebSocket /stream" [accepted]
+INFO:root:🟢 WebSocket connection accepted.
+INFO:     connection open
+INFO:root:🔗 Connected: {'event': 'connected'}
+INFO:root:📞 Started call with 06355026749
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+INFO:root:🔸 Buffer too short: 320 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 640 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 960 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1280 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1600 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1920 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2240 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2560 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2880 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3200 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3520 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3840 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4160 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4480 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4800 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5120 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5440 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5760 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6080 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6400 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6720 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7040 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7360 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7680 bytes. Waiting for more.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔊 Audio buffer ready: 88960 bytes
+INFO:root:💾 Temp WAV created at /tmp/tmp7p1hzefc.wav
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/speech-to-text "HTTP/1.1 200 OK"
+INFO:root:📝 Transcript (en-IN): This is a test.
+INFO:root:⏱ Sarvam STT time: 1.18s
+INFO:root:📝 Transcript: This is a test.
+INFO:root:📝 Input: This is a test.
+📝 Input: This is a test.
+ normalize_text_with_gpt = This is a test.
+INFO:root:🌍 fastText Prediction: en (0.99)
+INFO:root:🔍 Matched Gujarati Keywords: []
+INFO:root:🧾 Final normalized transcript: This is a test.
+match : [{'id': 'podar_16',
+ 'metadata': {'answer': 'CBSE, ICSE અને વધુ ઉપલબ્ધ છે. '
+                        'https://www.podareducation.org/curriculum',
+              'context': 'school',
+              'intent': 'curriculum_info',
+              'language': 'gu',
+              'question': 'પોદાર સ્કૂલ કયો અભ્યાસક્રમ અનુસરે છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.158321902,
+ 'values': []}, {'id': 'podar_23',
+ 'metadata': {'answer': 'Uniform policy info છે: '
+                        'https://www.podareducation.org/policies/uniform.',
+              'context': 'school',
+              'intent': 'uniform_policy',
+              'language': 'mixed_gu_en',
+              'question': 'Podar uniform policy શું છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.13056691,
+ 'values': []}, {'id': 'podar_18',
+ 'metadata': {'answer': 'Podar CBSE, ICSE વગેરે offer કરે છે. See: '
+                        'https://www.podareducation.org/curriculum',
+              'context': 'school',
+              'intent': 'curriculum_info',
+              'language': 'mixed_gu_en',
+              'question': 'Podar કયો curriculum follow કરે છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.128732249,
+ 'values': []}]
+WARNING:root:⚠ No good Pinecone match. Using GPT fallback.
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+INFO:root:🔸 Buffer too short: 320 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 640 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 960 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1280 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1600 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1920 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2240 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2560 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2880 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3200 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3520 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3840 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4160 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4480 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4800 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5120 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5440 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5760 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6080 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6400 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6720 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7040 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7360 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7680 bytes. Waiting for more.
+INFO:root:🔊 Audio buffer ready: 129600 bytes
+INFO:root:💾 Temp WAV created at /tmp/tmp5ki6vl57.wav
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/speech-to-text "HTTP/1.1 200 OK"
+INFO:root:📝 Transcript (en-IN): I cannot understand what you are saying.
+INFO:root:⏱ Sarvam STT time: 1.16s
+INFO:root:📝 Transcript: I cannot understand what you are saying.
+INFO:root:📝 Input: I cannot understand what you are saying.
+📝 Input: I cannot understand what you are saying.
+ normalize_text_with_gpt = I cannot understand what you are saying.
+INFO:root:🌍 fastText Prediction: en (0.99)
+INFO:root:🔍 Matched Gujarati Keywords: []
+INFO:root:🧾 Final normalized transcript: I cannot understand what you are saying.
+match : [{'id': 'podar_18',
+ 'metadata': {'answer': 'Podar CBSE, ICSE વગેરે offer કરે છે. See: '
+                        'https://www.podareducation.org/curriculum',
+              'context': 'school',
+              'intent': 'curriculum_info',
+              'language': 'mixed_gu_en',
+              'question': 'Podar કયો curriculum follow કરે છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.121852763,
+ 'values': []}, {'id': 'podar_0',
+ 'metadata': {'answer': 'Visit https://www.podareducation.org/admissions to '
+                        'apply online.',
+              'context': 'school',
+              'intent': 'admission_process',
+              'language': 'en',
+              'question': 'How can I apply for admission to Podar '
+                          'International School?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.104634605,
+ 'values': []}, {'id': 'podar_13',
+ 'metadata': {'answer': 'Yes, transport છે. Visit: '
+                        'https://www.podareducation.org/transport',
+              'context': 'school',
+              'intent': 'transport_info',
+              'language': 'mixed_gu_en',
+              'question': 'Podar transport આપે છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.102621801,
+ 'values': []}]
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+INFO:root:🔸 Buffer too short: 320 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 640 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 960 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1280 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1600 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1920 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2240 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2560 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2880 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3200 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3520 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3840 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4160 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4480 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4800 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5120 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5440 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5760 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6080 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6400 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6720 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7040 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7360 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7680 bytes. Waiting for more.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔊 Audio buffer ready: 234560 bytes
+INFO:root:💾 Temp WAV created at /tmp/tmpvsrx8qy6.wav
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/speech-to-text "HTTP/1.1 200 OK"
+INFO:root:📝 Transcript (en-IN): Okay.
+INFO:root:⏱ Sarvam STT time: 1.37s
+INFO:root:📝 Transcript: Okay.
+INFO:root:📝 Input: Okay.
+📝 Input: Okay.
+ normalize_text_with_gpt = Okay.
+INFO:root:🌍 fastText Prediction: en (0.88)
+INFO:root:🔍 Matched Gujarati Keywords: []
+INFO:root:🧾 Final normalized transcript: Okay.
+match : [{'id': 'podar_28',
+ 'metadata': {'answer': 'Holiday list છે: '
+                        'https://www.podareducation.org/calendar.',
+              'context': 'school',
+              'intent': 'holiday_list',
+              'language': 'mixed_gu_en',
+              'question': 'Holiday list કયાંથી male?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.166045725,
+ 'values': []}, {'id': 'podar_18',
+ 'metadata': {'answer': 'Podar CBSE, ICSE વગેરે offer કરે છે. See: '
+                        'https://www.podareducation.org/curriculum',
+              'context': 'school',
+              'intent': 'curriculum_info',
+              'language': 'mixed_gu_en',
+              'question': 'Podar કયો curriculum follow કરે છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.131133988,
+ 'values': []}, {'id': 'podar_3',
+ 'metadata': {'answer': 'Apply online at '
+                        'https://www.podareducation.org/admissions જેથી તમે '
+                        'admission મેળવી શકો.',
+              'context': 'school',
+              'intent': 'admission_process',
+              'language': 'mixed_gu_en',
+              'question': 'Admission માટે apply કેવી રીતે કરું in Podar '
+                          'International School?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.106979616,
+ 'values': []}]
+WARNING:root:⚠ No good Pinecone match. Using GPT fallback.
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+INFO:root:🔸 Buffer too short: 320 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 640 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 960 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1280 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1600 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1920 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2240 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2560 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2880 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3200 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3520 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3840 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4160 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4480 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4800 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5120 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5440 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5760 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6080 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6400 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6720 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7040 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7360 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7680 bytes. Waiting for more.
+INFO:root:🔊 Audio buffer ready: 274880 bytes
+INFO:root:💾 Temp WAV created at /tmp/tmpg9vxbhjr.wav
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/speech-to-text "HTTP/1.1 200 OK"
+INFO:root:📝 Transcript (en-IN): What is the uniform policy at the bottom?
+INFO:root:⏱ Sarvam STT time: 1.34s
+INFO:root:📝 Transcript: What is the uniform policy at the bottom?
+INFO:root:📝 Input: What is the uniform policy at the bottom?
+📝 Input: What is the uniform policy at the bottom?
+ normalize_text_with_gpt = What is the uniform policy at the bottom?
+INFO:root:🌍 fastText Prediction: en (0.95)
+INFO:root:🔍 Matched Gujarati Keywords: []
+INFO:root:🧾 Final normalized transcript: What is the uniform policy at the bottom?
+match : [{'id': 'podar_20',
+ 'metadata': {'answer': 'The uniform policy is detailed at '
+                        'https://www.podareducation.org/policies/uniform.',
+              'context': 'school',
+              'intent': 'uniform_policy',
+              'language': 'en',
+              'question': 'What is the uniform policy at Podar International '
+                          'School?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.593453705,
+ 'values': []}, {'id': 'podar_24',
+ 'metadata': {'answer': 'Uniform policy देखें: '
+                        'https://www.podareducation.org/policies/uniform.',
+              'context': 'school',
+              'intent': 'uniform_policy',
+              'language': 'mixed_hi_en',
+              'question': 'Podar uniform policy क्या है?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.519423306,
+ 'values': []}, {'id': 'podar_23',
+ 'metadata': {'answer': 'Uniform policy info છે: '
+                        'https://www.podareducation.org/policies/uniform.',
+              'context': 'school',
+              'intent': 'uniform_policy',
+              'language': 'mixed_gu_en',
+              'question': 'Podar uniform policy શું છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.49910444,
+ 'values': []}]
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+INFO:root:🔸 Buffer too short: 320 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 640 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 960 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1280 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1600 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 1920 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2240 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2560 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 2880 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3200 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3520 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 3840 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4160 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4480 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 4800 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5120 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5440 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 5760 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6080 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6400 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 6720 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7040 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7360 bytes. Waiting for more.
+INFO:root:🔸 Buffer too short: 7680 bytes. Waiting for more.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔇 No actual speech detected. Skipping STT.
+INFO:root:🔊 Audio buffer ready: 230400 bytes
+INFO:root:💾 Temp WAV created at /tmp/tmpta069qr3.wav
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/speech-to-text "HTTP/1.1 200 OK"
+INFO:root:📝 Transcript (en-IN): This is a transcription of the audio.
+INFO:root:⏱ Sarvam STT time: 1.34s
+INFO:root:📝 Transcript: This is a transcription of the audio.
+INFO:root:📝 Input: This is a transcription of the audio.
+📝 Input: This is a transcription of the audio.
+ normalize_text_with_gpt = This is a transcription of the audio.
+INFO:root:🌍 fastText Prediction: en (0.90)
+INFO:root:🔍 Matched Gujarati Keywords: []
+INFO:root:🧾 Final normalized transcript: This is a transcription of the audio.
+match : [{'id': 'podar_18',
+ 'metadata': {'answer': 'Podar CBSE, ICSE વગેરે offer કરે છે. See: '
+                        'https://www.podareducation.org/curriculum',
+              'context': 'school',
+              'intent': 'curriculum_info',
+              'language': 'mixed_gu_en',
+              'question': 'Podar કયો curriculum follow કરે છે?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.113267846,
+ 'values': []}, {'id': 'podar_12',
+ 'metadata': {'answer': 'हाँ, ट्रांसपोर्ट उपलब्ध है। देखें: '
+                        'https://www.podareducation.org/transport',
+              'context': 'school',
+              'intent': 'transport_info',
+              'language': 'hi',
+              'question': 'क्या पोदार स्कूल ट्रांसपोर्ट सुविधा देता है?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.11207661,
+ 'values': []}, {'id': 'podar_3',
+ 'metadata': {'answer': 'Apply online at '
+                        'https://www.podareducation.org/admissions જેથી તમે '
+                        'admission મેળવી શકો.',
+              'context': 'school',
+              'intent': 'admission_process',
+              'language': 'mixed_gu_en',
+              'question': 'Admission માટે apply કેવી રીતે કરું in Podar '
+                          'International School?',
+              'school': 'Podar International School',
+              'source': 'official_website'},
+ 'score': 0.103310436,
+ 'values': []}]
+WARNING:root:⚠ No good Pinecone match. Using GPT fallback.
+INFO:httpx:HTTP Request: POST https://api.sarvam.ai/text-to-speech "HTTP/1.1 200 OK"
+ERROR:root:❌ Processing error:
+ERROR:root:WebSocket failure: WebSocket is not connected. Need to call "accept" first.
+INFO:root:connection closed
+INFO:     connection closed
